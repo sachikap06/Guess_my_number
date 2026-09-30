@@ -1,6 +1,10 @@
-# Getting Started with Create React App
+# Guess My Number 🎯
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🚀 **Live Demo:** [https://guess-my-number-five-silk.vercel.app](https://guess-my-number-five-silk.vercel.app)
+
+---
+
+## Getting Started with Create React App
 
 ## Available Scripts
 
